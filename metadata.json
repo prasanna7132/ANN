@@ -1,0 +1,6 @@
+{
+  "name": "NeuralLab AI",
+  "description": "A high-tech virtual laboratory platform for Artificial Neural Network research and academic accreditation mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Data Visualization", "Academic Analytics", "AI Simulation"]
+}
